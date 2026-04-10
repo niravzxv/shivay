@@ -13,9 +13,50 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Shivay Infotech | Affordable GPU Servers",
+  metadataBase: new URL("https://shivayinfotech.org"),
+  title: {
+    default: "Shivay Infotech | Dedicated AI & Compute Infrastructure",
+    template: "%s | Shivay Infotech",
+  },
   description:
-    "Dedicated GPU infrastructure for AI developers, startups, and creators.",
+    "Dedicated AI and compute infrastructure with full server control, predictable monthly pricing, and India-based low latency.",
+  keywords: [
+    "dedicated AI infrastructure",
+    "dedicated GPU server India",
+    "AI compute hosting",
+    "dedicated compute servers",
+    "LLM inference hosting",
+    "stable diffusion server",
+  ],
+  alternates: {
+    canonical: "/",
+  },
+  openGraph: {
+    type: "website",
+    url: "https://shivayinfotech.org",
+    title: "Shivay Infotech | Dedicated AI & Compute Infrastructure",
+    description:
+      "Run AI workloads and host production apps on dedicated servers with predictable cost.",
+    siteName: "Shivay Infotech",
+    locale: "en_IN",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Shivay Infotech | Dedicated AI & Compute Infrastructure",
+    description:
+      "Dedicated compute servers for AI inference, model training, and production APIs.",
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
 };
 
 export default function RootLayout({

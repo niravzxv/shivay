@@ -1,6 +1,16 @@
+import type { Metadata } from "next";
 import { Footer } from "@/components/landing/Footer";
 import { Header } from "@/components/landing/Header";
 import Link from "next/link";
+
+export const metadata: Metadata = {
+  title: "Terms & Conditions",
+  description:
+    "Terms governing use of Shivay Infotech dedicated AI and compute infrastructure, including billing, responsibilities, and service conditions.",
+  alternates: {
+    canonical: "/terms-and-conditions",
+  },
+};
 
 export default function TermsAndConditionsPage() {
   return (

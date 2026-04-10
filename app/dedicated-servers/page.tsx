@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { Footer } from "@/components/landing/Footer";
 import { Header } from "@/components/landing/Header";
 import { Check } from "lucide-react";
@@ -9,6 +10,15 @@ const points = [
   "Run multiple apps, APIs, and long-running workers on one server.",
   "Predictable monthly pricing with no hourly billing or hidden charges.",
 ];
+
+export const metadata: Metadata = {
+  title: "Dedicated Compute Servers",
+  description:
+    "Dedicated full-system hosting with GPU, CPU, RAM, and storage for AI workloads, APIs, and long-running production services.",
+  alternates: {
+    canonical: "/dedicated-servers",
+  },
+};
 
 export default function DedicatedServersPage() {
   return (

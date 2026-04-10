@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { Footer } from "@/components/landing/Footer";
 import { Header } from "@/components/landing/Header";
 
@@ -19,6 +20,15 @@ const faqs = [
     a: "Pricing is monthly for standard plans, with custom billing options for enterprise.",
   },
 ];
+
+export const metadata: Metadata = {
+  title: "Q&A",
+  description:
+    "Common questions about dedicated AI and compute infrastructure, billing, provisioning speed, and platform capabilities.",
+  alternates: {
+    canonical: "/faq",
+  },
+};
 
 export default function FAQPage() {
   return (
